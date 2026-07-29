@@ -1,4 +1,4 @@
-## Hi there, I'm MHaris50 👋
+## Hi there, I'm M. Haris 👋
 
 I am a Python Developer specializing in Data Science and Machine Learning. I build data-driven applications, implement machine learning algorithms, and develop functional web backends.
 
