@@ -10,4 +10,4 @@ I am a Python Developer specializing in Web Development, Data Science and Machin
 
 ---
 
-📫 **Let's Connect:** I am focused on building out robust, algorithmically driven backend and data science projects. Check out my repositories to see my latest work!
+📫 **Let's Connect:** I am focused on building out websites, robust, algorithmically driven backend and data science projects. Check out my repositories to see my latest work!
