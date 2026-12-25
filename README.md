@@ -1,13 +1,15 @@
-## Hi there, I'm M. Haris 👋
+# Hi, I'm M. Haris
 
-I am a Python Developer specializing in Web Development, Data Science and Machine Learning. I build data-driven applications, implement machine learning algorithms, and develop functional web backends.
+Full stack Python developer. I build web apps, APIs and automation tools, using AI-assisted development, and I test what I deliver.
 
-### 🛠️ Core Skills & Tech Stack
-* **Languages & Core:** Python, Object-Oriented Programming (OOP)
-* **Computer Science Fundamentals:** Data Structures & Algorithms (DSA), Linked Lists
-* **Data Science & ML:** Pandas, NumPy, Scikit-Learn (Data Pipelines & Clustering)
-* **Web Deployment:** Django (Full Website Development), Web APIs (FastAPI)
+## Skills
+- **Backend:** Python, Django, Django REST Framework, FastAPI
+- **Front end:** HTML, CSS, JavaScript
+- **Data:** SQL, pandas, NumPy, scikit-learn
 
----
+## Featured work
+- [Steam Hype vs. Player Retention](https://github.com/MHaris50/steam-retention-showcase): does game buzz turn into players who stay?
+- [Customer Segmentation Pipeline](https://github.com/MHaris50/ecommerce-customer-segmentation-pipeline): RFM + K-Means customer segments
+- [Customer Insights API](https://github.com/MHaris50/customer-insights-api): Django REST Framework backend with JWT login and a dashboard
 
-📫 **Let's Connect:** I am focused on building out websites, robust, algorithmically driven backend and data science projects. Check out my repositories to see my latest work!
+**Hire me:** [Upwork profile](https://www.upwork.com/freelancers/~01d4f5a515bb55d5ef)
